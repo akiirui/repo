@@ -1,7 +1,7 @@
 # Maintainer: Akatsuki Rui <aur@akii.work>
 
 pkgname=mihomo
-pkgver=1.19.30
+pkgver=1.19.31
 pkgrel=1
 pkgdesc="Another Clash Kernel by MetaCubeX, formerly known as Clash.Meta"
 arch=("x86_64" 'aarch64')
@@ -16,7 +16,7 @@ source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz
         "${pkgname}.service"
         "${pkgname}@.service"
         "config.yaml")
-sha256sums=('ee8a7107707e4bd485460139b1944e7be30016393783f2b4e928c14880c8ca8b'
+sha256sums=('5a04aa9cf4520e06fa1c13d37b6aca49209479690722d485c40034ab17f8581f'
             '3eea53645fad3bd42527d67b21d4a9bf1a3e6be44419eb6391870bff53c0e359'
             'e0ed75022fd8567f9a97932ed05a84a65f548e0629389c9fb6873c94bea0a57d'
             '90f7fdacecd5928e37865b4f841517f925c8bedc769f16f7a7a1e89b923f1fb9')
