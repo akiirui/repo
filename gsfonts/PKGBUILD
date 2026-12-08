@@ -1,0 +1,13 @@
+# Maintainer: David Runge <dvzrv@archlinux.org>
+# Contributor: Gaetan Bisson <bisson@archlinux.org>
+# Contributor: Firmicus <francois.archlinux.org>
+# Contributor: dorphell <dorphell@archlinux.org>
+
+_name=urw-base35-fonts
+pkgname=gsfonts
+pkgver=20200910
+pkgrel=6
+pkgdesc="(URW)++ base 35 font set (Empty Package)"
+url="https://github.com/ArtifexSoftware/urw-base35-fonts"
+arch=(any)
+license=('AGPL-3.0-only WITH PS-or-PDF-font-exception-20170817')
